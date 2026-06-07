@@ -11,15 +11,15 @@
 
 ## 📌 Giới thiệu
 
-Kho lưu trữ này tổng hợp toàn bộ các bài tập thực hành (**Lab**) và bài tập lớn (**Assignment**) mà tôi đã hoàn thành trong suốt chương trình đào tạo chuyên sâu **AI IN ACTION**. Mỗi ngày học (Day) tập trung vào các chủ đề cốt lõi của Trí tuệ Nhân tạo, Học máy (Machine Learning) và Học sâu (Deep Learning).
-
+Kho lưu trữ này tổng hợp toàn bộ các bài tập thực hành (**Lab**) và bài tập lớn (**Assignment**) mà tôi đã hoàn thành trong suốt chương trình đào tạo chuyên sâu **AI IN ACTION**. 
 ---
 
 ## 👨‍💻 Thông tin học viên
 
 - **Họ và tên:** Đàm Mạnh Dũng
+- **Mã học viên:** 2A202600741
 - **Tài khoản GitHub:** [@dammanhdungvn](https://github.com/dammanhdungvn)
-- **Lớp / Khóa học:** AI In Action Program
+- **Lớp:** E402
 
 ---
 
@@ -40,20 +40,8 @@ Dưới đây là bảng tổng hợp chi tiết các bài Lab và Assignment th
 
 ---
 
-## 🛠️ Công cụ & Công nghệ sử dụng
-
-Trong suốt quá trình thực hành, tôi đã làm việc với các thư viện và công nghệ chính sau:
-
-* **Ngôn ngữ:** Python 3.x
-* **Thư viện Machine Learning:** Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
-* **Thư viện Deep Learning:** PyTorch, TensorFlow / Keras
-* **Môi trường:** Jupyter Notebook, Google Colab, VS Code
-* **Quản lý phiên bản:** Git & GitHub
-
----
-
 ## 📬 Liên hệ
 
 Nếu có bất kỳ câu hỏi nào liên quan đến các bài làm này, vui lòng liên hệ với tôi qua:
 * **GitHub:** [@dammanhdungvn](https://github.com/dammanhdungvn)
-* **Email học viên:** [damma@example.com] *(Thay bằng email của bạn nếu muốn)*
+* **Email học viên:** [dammanhdungvn@gmail.com]
